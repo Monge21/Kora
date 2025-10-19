@@ -1,0 +1,7 @@
+{
+  "name": "Kora",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
