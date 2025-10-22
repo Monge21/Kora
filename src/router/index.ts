@@ -1,16 +1,35 @@
 import { createRouter, createWebHistory } from '@ionic/vue-router';
-import { RouteRecordRaw } from 'vue-router';
-import HomePage from '../views/HomePage.vue'
+import HomePage from '@/views/HomePage.vue';
+import MetasPage from '@/views/MetasPage.vue';
+import TransPage from '@/views/TransPage.vue';
+import RecomenPage from '@/views/RecomenPage.vue';
+import AjustesPage from '@/views/AjustesPage.vue';
 
-const routes: Array<RouteRecordRaw> = [
+const routes = [
   {
     path: '/',
-    redirect: '/home'
-  },
-  {
-    path: '/home',
     name: 'Home',
     component: HomePage
+  },
+  {
+    path: '/transacciones',
+    name: 'Transacciones',
+    component: TransPage
+  },
+  {
+    path: '/metas',
+    name: 'Metas',
+    component: MetasPage
+  },
+  {
+    path: '/recomendaciones',
+    name: 'Recomendaciones',
+    component: RecomenPage
+  },
+  {
+    path: '/ajustes',
+    name: 'Ajustes',
+    component: AjustesPage
   }
 ]
 

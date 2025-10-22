@@ -1,15 +1,15 @@
 {
   "name": "Kora",
-  "private": true,
   "version": "0.0.1",
-  "type": "module",
+  "private": true,
+  "description": "An Ionic project",
   "scripts": {
-    "dev": "vite",
     "build": "vue-tsc && vite build",
-    "preview": "vite preview",
-    "test:e2e": "cypress run",
     "test:unit": "vitest",
-    "lint": "eslint ."
+    "test:e2e": "cypress run",
+    "lint": "eslint .",
+    "dev": "vite",
+    "preview": "vite preview"
   },
   "dependencies": {
     "@capacitor/app": "7.1.0",
@@ -19,14 +19,26 @@
     "@capacitor/status-bar": "7.0.3",
     "@ionic/vue": "^8.0.0",
     "@ionic/vue-router": "^8.0.0",
+    "@mdi/font": "5.9.55",
+    "apexcharts": "^5.3.5",
+    "chart.js": "^4.5.1",
+    "date-fns": "^4.1.0",
     "ionicons": "^7.0.0",
+    "roboto-fontface": "*",
     "vue": "^3.3.0",
-    "vue-router": "^4.2.0"
+    "vue-chartjs": "^5.3.2",
+    "vue-router": "^4.2.0",
+    "vue3-apexcharts": "^1.10.0",
+    "vuetify": "^3.0.0-beta.0",
+    "vuex": "^4.0.0",
+    "webfontloader": "^1.0.0"
   },
   "devDependencies": {
     "@capacitor/cli": "7.4.3",
+    "@types/webfontloader": "^1.0.0",
     "@vitejs/plugin-legacy": "^5.0.0",
     "@vitejs/plugin-vue": "^4.0.0",
+    "@vue/cli-plugin-vuex": "~5.0.0",
     "@vue/eslint-config-typescript": "^12.0.0",
     "@vue/test-utils": "^2.3.0",
     "cypress": "^13.5.0",
@@ -37,10 +49,12 @@
     "typescript": "~5.6.2",
     "vite": "~5.2.0",
     "vitest": "^0.34.6",
-    "vue-tsc": "^2.1.10"
+    "vue-cli-plugin-vuetify": "~2.5.8",
+    "vue-tsc": "^2.1.10",
+    "webpack-plugin-vuetify": "^2.0.0-alpha.0"
   },
   "overrides": {
     "rollup": "4.44.0"
   },
-  "description": "An Ionic project"
+  "type": "module"
 }
